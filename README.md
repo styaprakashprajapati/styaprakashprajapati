@@ -110,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0576-out-of-boundary-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0576-out-of-boundary-paths) |
 | [0647-palindromic-substrings](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0647-palindromic-substrings) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
+| [0741-cherry-pickup](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0741-cherry-pickup) |
 | [1137-n-th-tribonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1137-n-th-tribonacci-number) |
 | [1186-maximum-subarray-sum-with-one-deletion](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1186-maximum-subarray-sum-with-one-deletion) |
 | [1493-longest-subarray-of-1s-after-deleting-one-element](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1493-longest-subarray-of-1s-after-deleting-one-element) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0704-binary-search](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0724-find-pivot-index) |
+| [0741-cherry-pickup](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0741-cherry-pickup) |
 | [0819-most-common-word](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0819-most-common-word) |
 | [0850-rectangle-area-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0850-rectangle-area-ii) |
 | [0875-koko-eating-bananas](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0875-koko-eating-bananas) |
@@ -437,6 +439,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0240-search-a-2d-matrix-ii) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0542-01-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0542-01-matrix) |
+| [0741-cherry-pickup](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0741-cherry-pickup) |
 | [0885-spiral-matrix-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0885-spiral-matrix-iii) |
 | [1074-number-of-submatrices-that-sum-to-target](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1074-number-of-submatrices-that-sum-to-target) |
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |

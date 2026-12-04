@@ -52,6 +52,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0443-string-compression](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0443-string-compression) |
 | [0466-count-the-repetitions](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0467-unique-substrings-in-wraparound-string) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 | [0557-reverse-words-in-a-string-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0557-reverse-words-in-a-string-iii) |
 | [0567-permutation-in-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0567-permutation-in-string) |
 | [0647-palindromic-substrings](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0647-palindromic-substrings) |
@@ -102,6 +103,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0464-can-i-win) |
 | [0466-count-the-repetitions](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0466-count-the-repetitions) |
 | [0467-unique-substrings-in-wraparound-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0467-unique-substrings-in-wraparound-string) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 | [0509-fibonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0509-fibonacci-number) |
 | [0526-beautiful-arrangement](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0526-beautiful-arrangement) |
 | [0542-01-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0542-01-matrix) |
@@ -315,6 +317,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0454-4sum-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0454-4sum-ii) |
 | [0456-132-pattern](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0456-132-pattern) |
 | [0457-circular-array-loop](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0457-circular-array-loop) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 | [0480-sliding-window-median](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0480-sliding-window-median) |
 | [0485-max-consecutive-ones](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0485-max-consecutive-ones) |
 | [0493-reverse-pairs](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0493-reverse-pairs) |
@@ -610,6 +613,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0349-intersection-of-two-arrays) |
 | [0354-russian-doll-envelopes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0354-russian-doll-envelopes) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0442-find-all-duplicates-in-an-array) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 | [0561-array-partition](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0621-task-scheduler) |
@@ -700,6 +704,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0207-course-schedule) |
 | [0257-binary-tree-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 ## Binary Tree
 |  |
 | ------- |
@@ -747,6 +752,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0014-longest-common-prefix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0014-longest-common-prefix) |
 | [0212-word-search-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0212-word-search-ii) |
+| [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 ## Geometry
 |  |
 | ------- |

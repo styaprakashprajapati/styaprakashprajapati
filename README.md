@@ -201,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2235-add-two-integers) |
 | [2965-find-missing-and-repeated-values](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2965-find-missing-and-repeated-values) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Two Pointers
 |  |
 | ------- |
@@ -375,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2270-number-of-ways-to-split-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2270-number-of-ways-to-split-array) |
 | [2594-minimum-time-to-repair-cars](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2594-minimum-time-to-repair-cars) |
 | [2965-find-missing-and-repeated-values](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2965-find-missing-and-repeated-values) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 | [3316-find-maximum-removals-from-source-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3316-find-maximum-removals-from-source-string) |
 ## Hash Table
 |  |
@@ -422,6 +424,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1275-find-winner-on-a-tic-tac-toe-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1275-find-winner-on-a-tic-tac-toe-game) |
 | [1748-sum-of-unique-elements](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1748-sum-of-unique-elements) |
 | [2965-find-missing-and-repeated-values](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2965-find-missing-and-repeated-values) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 | [3316-find-maximum-removals-from-source-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3316-find-maximum-removals-from-source-string) |
 ## Stack
 |  |
@@ -487,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1314-matrix-block-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1314-matrix-block-sum) |
 | [1480-running-sum-of-1d-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1480-running-sum-of-1d-array) |
 | [2270-number-of-ways-to-split-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2270-number-of-ways-to-split-array) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Sliding Window
 |  |
 | ------- |
@@ -529,6 +533,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1004-max-consecutive-ones-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1004-max-consecutive-ones-iii) |
 | [1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1292-maximum-side-length-of-a-square-with-sum-less-than-or-equal-to-threshold) |
 | [2594-minimum-time-to-repair-cars](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2594-minimum-time-to-repair-cars) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -587,6 +592,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0204-count-primes) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Rolling Hash
 |  |
 | ------- |
@@ -643,6 +649,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0819-most-common-word](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0819-most-common-word) |
 | [0923-3sum-with-multiplicity](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0923-3sum-with-multiplicity) |
 | [1748-sum-of-unique-elements](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1748-sum-of-unique-elements) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Counting Sort
 |  |
 | ------- |
@@ -779,10 +786,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0149-max-points-on-a-line) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [0149-max-points-on-a-line](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0149-max-points-on-a-line) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Treap
 |  |
 | ------- |
@@ -837,6 +846,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0062-unique-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0062-unique-paths) |
+| [3312-sorted-gcd-pair-queries](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/3312-sorted-gcd-pair-queries) |
 ## Binary Search Tree
 |  |
 | ------- |

@@ -143,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0257-binary-tree-paths) |
 | [0306-additive-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0306-additive-number) |
 | [0526-beautiful-arrangement](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0526-beautiful-arrangement) |
+| [0679-24-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0679-24-game) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Bit Manipulation
 |  |
@@ -197,6 +198,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0539-minimum-time-difference](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0539-minimum-time-difference) |
 | [0553-optimal-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0553-optimal-division) |
 | [0593-valid-square](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0593-valid-square) |
+| [0679-24-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0679-24-game) |
 | [1137-n-th-tribonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1137-n-th-tribonacci-number) |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1295-find-numbers-with-even-number-of-digits) |
 | [2235-add-two-integers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2235-add-two-integers) |
@@ -343,6 +345,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0621-task-scheduler](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0621-task-scheduler) |
 | [0643-maximum-average-subarray-i](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0645-set-mismatch) |
+| [0679-24-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0679-24-game) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0704-binary-search](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0724-find-pivot-index) |

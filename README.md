@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0290-word-pattern) |
 | [0306-additive-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0306-additive-number) |
 | [0316-remove-duplicate-letters](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0316-remove-duplicate-letters) |
+| [0383-ransom-note](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0383-ransom-note) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
 | [0420-strong-password-checker](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0420-strong-password-checker) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0438-find-all-anagrams-in-a-string) |
@@ -409,6 +410,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0290-word-pattern](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0290-word-pattern) |
 | [0349-intersection-of-two-arrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0349-intersection-of-two-arrays) |
 | [0355-design-twitter](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0355-design-twitter) |
+| [0383-ransom-note](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0383-ransom-note) |
 | [0438-find-all-anagrams-in-a-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0438-find-all-anagrams-in-a-string) |
 | [0442-find-all-duplicates-in-an-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0442-find-all-duplicates-in-an-array) |
 | [0447-number-of-boomerangs](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0447-number-of-boomerangs) |
@@ -651,6 +653,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0229-majority-element-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0229-majority-element-ii) |
+| [0383-ransom-note](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0383-ransom-note) |
 | [0621-task-scheduler](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0621-task-scheduler) |
 | [0819-most-common-word](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0819-most-common-word) |
 | [0923-3sum-with-multiplicity](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0923-3sum-with-multiplicity) |

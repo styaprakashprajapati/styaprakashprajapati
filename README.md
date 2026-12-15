@@ -34,6 +34,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0151-reverse-words-in-a-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0151-reverse-words-in-a-string) |
 | [0166-fraction-to-recurring-decimal](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0166-fraction-to-recurring-decimal) |
 | [0179-largest-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0179-largest-number) |
@@ -92,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0131-palindrome-partitioning](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0131-palindrome-partitioning) |
 | [0132-palindrome-partitioning-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0132-palindrome-partitioning-ii) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0152-maximum-product-subarray](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0198-house-robber) |
 | [0221-maximal-square](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0221-maximal-square) |
@@ -293,6 +295,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0128-longest-consecutive-sequence](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0128-longest-consecutive-sequence) |
 | [0134-gas-station](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0134-gas-station) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0149-max-points-on-a-line](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0149-max-points-on-a-line) |
 | [0152-maximum-product-subarray](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0152-maximum-product-subarray) |
 | [0164-maximum-gap](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0164-maximum-gap) |
@@ -401,6 +404,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0127-word-ladder) |
 | [0128-longest-consecutive-sequence](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0128-longest-consecutive-sequence) |
 | [0133-clone-graph](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0133-clone-graph) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0146-lru-cache](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0149-max-points-on-a-line) |
 | [0166-fraction-to-recurring-decimal](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0166-fraction-to-recurring-decimal) |
@@ -680,6 +684,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0070-climbing-stairs) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0464-can-i-win](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0509-fibonacci-number) |
 | [0546-remove-boxes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0546-remove-boxes) |
@@ -786,6 +791,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0014-longest-common-prefix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0014-longest-common-prefix) |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 | [0212-word-search-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0212-word-search-ii) |
 | [0472-concatenated-words](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0472-concatenated-words) |
 ## Geometry
@@ -943,4 +949,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0416-partition-equal-subset-sum) |
+## Brute-Force Search
+|  |
+| ------- |
+| [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
 <!---LeetCode Topics End-->

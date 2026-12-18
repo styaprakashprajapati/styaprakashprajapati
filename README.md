@@ -330,6 +330,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
+| [0407-trapping-rain-water-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0407-trapping-rain-water-ii) |
 | [0413-arithmetic-slices](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0413-arithmetic-slices) |
 | [0416-partition-equal-subset-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0416-partition-equal-subset-sum) |
 | [0436-find-right-interval](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0436-find-right-interval) |
@@ -474,6 +475,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0240-search-a-2d-matrix-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0240-search-a-2d-matrix-ii) |
 | [0363-max-sum-of-rectangle-no-larger-than-k](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0363-max-sum-of-rectangle-no-larger-than-k) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0407-trapping-rain-water-ii) |
 | [0542-01-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0542-01-matrix) |
 | [0741-cherry-pickup](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0741-cherry-pickup) |
 | [0885-spiral-matrix-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0885-spiral-matrix-iii) |
@@ -785,6 +787,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0264-ugly-number-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0264-ugly-number-ii) |
 | [0355-design-twitter](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0355-design-twitter) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
+| [0407-trapping-rain-water-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0407-trapping-rain-water-ii) |
 | [0420-strong-password-checker](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0420-strong-password-checker) |
 | [0480-sliding-window-median](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0480-sliding-window-median) |
 | [0621-task-scheduler](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0621-task-scheduler) |
@@ -856,6 +859,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
+| [0407-trapping-rain-water-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0407-trapping-rain-water-ii) |
 | [0542-01-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0542-01-matrix) |
 ## Bidirectional Search
 |  |

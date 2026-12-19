@@ -117,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0546-remove-boxes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0546-remove-boxes) |
 | [0553-optimal-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0553-optimal-division) |
 | [0576-out-of-boundary-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0576-out-of-boundary-paths) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [0647-palindromic-substrings](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0647-palindromic-substrings) |
 | [0689-maximum-sum-of-3-non-overlapping-subarrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0689-maximum-sum-of-3-non-overlapping-subarrays) |
 | [0741-cherry-pickup](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0741-cherry-pickup) |
@@ -149,6 +150,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0257-binary-tree-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0257-binary-tree-paths) |
 | [0306-additive-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0306-additive-number) |
 | [0526-beautiful-arrangement](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [0679-24-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0679-24-game) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Bit Manipulation
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0338-counting-bits) |
 | [0464-can-i-win](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0464-can-i-win) |
 | [0526-beautiful-arrangement](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [0645-set-mismatch](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0645-set-mismatch) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Bitmask
@@ -171,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0464-can-i-win](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0464-can-i-win) |
 | [0526-beautiful-arrangement](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0526-beautiful-arrangement) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [2002-maximum-product-of-the-length-of-two-palindromic-subsequences](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/2002-maximum-product-of-the-length-of-two-palindromic-subsequences) |
 ## Math
 |  |
@@ -354,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0561-array-partition](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0561-array-partition) |
 | [0611-valid-triangle-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0611-valid-triangle-number) |
 | [0621-task-scheduler](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0621-task-scheduler) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [0643-maximum-average-subarray-i](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0643-maximum-average-subarray-i) |
 | [0645-set-mismatch](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0645-set-mismatch) |
 | [0679-24-game](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0679-24-game) |
@@ -695,6 +700,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0464-can-i-win](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0464-can-i-win) |
 | [0509-fibonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0509-fibonacci-number) |
 | [0546-remove-boxes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0546-remove-boxes) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 | [1137-n-th-tribonacci-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/1137-n-th-tribonacci-number) |
 ## Newton's Method
 |  |
@@ -901,10 +907,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0322-coin-change](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0322-coin-change) |
 | [0416-partition-equal-subset-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0416-partition-equal-subset-sum) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 ## Complete Knapsack
 |  |
 | ------- |
 | [0322-coin-change](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0322-coin-change) |
+| [0638-shopping-offers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0638-shopping-offers) |
 ## Longest Increasing Subsequence
 |  |
 | ------- |

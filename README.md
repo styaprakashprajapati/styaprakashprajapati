@@ -315,6 +315,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0179-largest-number) |
 | [0189-rotate-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0200-number-of-islands) |
 | [0204-count-primes](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0204-count-primes) |
 | [0209-minimum-size-subarray-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0209-minimum-size-subarray-sum) |
 | [0212-word-search-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0212-word-search-ii) |
@@ -486,6 +487,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0074-search-a-2d-matrix](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0074-search-a-2d-matrix) |
 | [0079-word-search](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0079-word-search) |
 | [0085-maximal-rectangle](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0085-maximal-rectangle) |
+| [0200-number-of-islands](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0200-number-of-islands) |
 | [0212-word-search-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0212-word-search-ii) |
 | [0221-maximal-square](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0221-maximal-square) |
 | [0240-search-a-2d-matrix-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0240-search-a-2d-matrix-ii) |
@@ -771,6 +773,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0112-path-sum) |
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0133-clone-graph](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0133-clone-graph) |
+| [0200-number-of-islands](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0207-course-schedule) |
 | [0257-binary-tree-paths](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0257-binary-tree-paths) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
@@ -881,6 +884,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0112-path-sum) |
 | [0127-word-ladder](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0127-word-ladder) |
 | [0133-clone-graph](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0133-clone-graph) |
+| [0200-number-of-islands](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0200-number-of-islands) |
 | [0207-course-schedule](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0207-course-schedule) |
 | [0322-coin-change](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0322-coin-change) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
@@ -969,6 +973,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0128-longest-consecutive-sequence](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0128-longest-consecutive-sequence) |
+| [0200-number-of-islands](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0200-number-of-islands) |
 | [0399-evaluate-division](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0399-evaluate-division) |
 ## Shortest Path
 |  |

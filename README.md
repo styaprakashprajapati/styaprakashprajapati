@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0260-single-number-iii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0260-single-number-iii) |
 | [0274-h-index](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0274-h-index) |
 | [0275-h-index-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0275-h-index-ii) |
+| [0284-peeking-iterator](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0284-peeking-iterator) |
 | [0287-find-the-duplicate-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0287-find-the-duplicate-number) |
 | [0312-burst-balloons](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0315-count-of-smaller-numbers-after-self) |
@@ -863,6 +864,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0146-lru-cache) |
+| [0284-peeking-iterator](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0284-peeking-iterator) |
 | [0355-design-twitter](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0355-design-twitter) |
 ## Doubly-Linked List
 |  |
@@ -995,4 +997,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0139-word-break) |
+## Iterator
+|  |
+| ------- |
+| [0284-peeking-iterator](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0284-peeking-iterator) |
 <!---LeetCode Topics End-->

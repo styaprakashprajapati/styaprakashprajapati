@@ -240,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0165-compare-version-numbers](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0165-compare-version-numbers) |
 | [0189-rotate-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0287-find-the-duplicate-number) |
+| [0321-create-maximum-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0321-create-maximum-number) |
 | [0349-intersection-of-two-arrays](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0349-intersection-of-two-arrays) |
 | [0443-string-compression](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0443-string-compression) |
 | [0457-circular-array-loop](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0457-circular-array-loop) |
@@ -265,6 +266,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0134-gas-station](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0134-gas-station) |
 | [0179-largest-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0179-largest-number) |
 | [0316-remove-duplicate-letters](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0321-create-maximum-number) |
 | [0330-patching-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0330-patching-array) |
 | [0420-strong-password-checker](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0420-strong-password-checker) |
 | [0452-minimum-number-of-arrows-to-burst-balloons](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0452-minimum-number-of-arrows-to-burst-balloons) |
@@ -342,6 +344,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0287-find-the-duplicate-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0287-find-the-duplicate-number) |
 | [0312-burst-balloons](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0312-burst-balloons) |
 | [0315-count-of-smaller-numbers-after-self](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0315-count-of-smaller-numbers-after-self) |
+| [0321-create-maximum-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0321-create-maximum-number) |
 | [0322-coin-change](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0322-coin-change) |
 | [0330-patching-array](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0330-patching-array) |
 | [0335-self-crossing](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0335-self-crossing) |
@@ -481,6 +484,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0114-flatten-binary-tree-to-linked-list](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0114-flatten-binary-tree-to-linked-list) |
 | [0227-basic-calculator-ii](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0227-basic-calculator-ii) |
 | [0316-remove-duplicate-letters](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0321-create-maximum-number) |
 | [0394-decode-string](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0394-decode-string) |
 | [0456-132-pattern](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0456-132-pattern) |
 ## Matrix
@@ -520,6 +524,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0084-largest-rectangle-in-histogram](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0084-largest-rectangle-in-histogram) |
 | [0085-maximal-rectangle](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0085-maximal-rectangle) |
 | [0316-remove-duplicate-letters](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0316-remove-duplicate-letters) |
+| [0321-create-maximum-number](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0321-create-maximum-number) |
 | [0456-132-pattern](https://github.com/styaprakashprajapati/styaprakashprajapati/tree/master/0456-132-pattern) |
 ## Prefix Sum
 |  |
